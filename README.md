@@ -158,8 +158,3 @@ feiradeciencias2025/
   <p><strong>🌎 Mundo Conectado</strong></p>
   <p>Feira de Ciências 2025 · Desenvolvido com curiosidade e tecnologia.</p>
 </div>
-'''
-
-path = Path("/mnt/data/README.md")
-path.write_text(content, encoding="utf-8")
-print(f"Arquivo criado: {path}")
