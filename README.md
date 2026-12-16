@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''<div align="center">
+<div align="center">
 
   <img src="logo-mdc.png" alt="Logo Mundo Conectado" width="170">
 
